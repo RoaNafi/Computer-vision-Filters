@@ -1,0 +1,12 @@
+# Ignore virtual environment folder
+.venv/
+
+# Ignore PyCharm files
+.idea/
+
+# Ignore Python compiled files
+__pycache__/
+*.pyc
+
+# Ignore output and results files
+*results*.py

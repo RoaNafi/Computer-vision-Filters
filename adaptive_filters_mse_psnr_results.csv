@@ -1,0 +1,163 @@
+Sample,Filter,Noise Type,Noise Level,Kernel Size,MSE,PSNR,D,Sigma Color,Sigma Space
+1,Adaptive Mean Filter,gaussian,low,3,42.16811128,31.88096212,,,
+2,Adaptive Mean Filter,gaussian,low,3,56.53776964,30.60741689,,,
+3,Adaptive Mean Filter,gaussian,low,3,41.21813026,31.97992074,,,
+1,Adaptive Mean Filter,gaussian,low,7,47.97948645,31.32024766,,,
+2,Adaptive Mean Filter,gaussian,low,7,68.05443457,29.80223931,,,
+3,Adaptive Mean Filter,gaussian,low,7,51.38904752,31.02209793,,,
+1,Adaptive Mean Filter,gaussian,low,11,55.03878944,30.72411488,,,
+2,Adaptive Mean Filter,gaussian,low,11,76.67248216,29.28440838,,,
+3,Adaptive Mean Filter,gaussian,low,11,64.33949718,30.04602698,,,
+1,Adaptive Mean Filter,gaussian,medium,3,77.2413666,29.25230412,,,
+2,Adaptive Mean Filter,gaussian,medium,3,83.26832265,28.92600545,,,
+3,Adaptive Mean Filter,gaussian,medium,3,83.30669023,28.92400481,,,
+1,Adaptive Mean Filter,gaussian,medium,7,70.36837449,29.65702842,,,
+2,Adaptive Mean Filter,gaussian,medium,7,85.15716096,28.82859187,,,
+3,Adaptive Mean Filter,gaussian,medium,7,84.68691931,28.85264026,,,
+1,Adaptive Mean Filter,gaussian,medium,11,72.08320216,29.5524629,,,
+2,Adaptive Mean Filter,gaussian,medium,11,88.68913886,28.65209923,,,
+3,Adaptive Mean Filter,gaussian,medium,11,89.27245887,28.62362864,,,
+1,Adaptive Mean Filter,gaussian,high,3,96.13069273,28.30218289,,,
+2,Adaptive Mean Filter,gaussian,high,3,97.79595676,28.22759461,,,
+3,Adaptive Mean Filter,gaussian,high,3,100.5260183,28.1080188,,,
+1,Adaptive Mean Filter,gaussian,high,7,96.27769033,28.29554698,,,
+2,Adaptive Mean Filter,gaussian,high,7,100.5514537,28.10692007,,,
+3,Adaptive Mean Filter,gaussian,high,7,102.5334771,28.02214676,,,
+1,Adaptive Mean Filter,gaussian,high,11,97.33063014,28.24830826,,,
+2,Adaptive Mean Filter,gaussian,high,11,102.9725112,28.00359057,,,
+3,Adaptive Mean Filter,gaussian,high,11,104.3836995,27.94447676,,,
+1,Adaptive Mean Filter,salt_pepper,low,3,56.09274434,30.64173672,,,
+2,Adaptive Mean Filter,salt_pepper,low,3,67.20578734,29.85673687,,,
+3,Adaptive Mean Filter,salt_pepper,low,3,52.94271248,30.89274173,,,
+1,Adaptive Mean Filter,salt_pepper,low,7,62.23812671,30.19023848,,,
+2,Adaptive Mean Filter,salt_pepper,low,7,79.47801502,29.12833349,,,
+3,Adaptive Mean Filter,salt_pepper,low,7,68.58414752,29.76856616,,,
+1,Adaptive Mean Filter,salt_pepper,low,11,65.26496999,29.98400218,,,
+2,Adaptive Mean Filter,salt_pepper,low,11,84.80550543,28.84656314,,,
+3,Adaptive Mean Filter,salt_pepper,low,11,76.97658127,29.26721742,,,
+1,Adaptive Mean Filter,salt_pepper,medium,3,73.33662809,29.47759423,,,
+2,Adaptive Mean Filter,salt_pepper,medium,3,80.04684389,29.09736148,,,
+3,Adaptive Mean Filter,salt_pepper,medium,3,70.70629787,29.63622262,,,
+1,Adaptive Mean Filter,salt_pepper,medium,7,76.4284465,29.29825329,,,
+2,Adaptive Mean Filter,salt_pepper,medium,7,89.18713973,28.62778125,,,
+3,Adaptive Mean Filter,salt_pepper,medium,7,86.1610564,28.77769346,,,
+1,Adaptive Mean Filter,salt_pepper,medium,11,79.66390775,29.11818755,,,
+2,Adaptive Mean Filter,salt_pepper,medium,11,93.86515036,28.40575981,,,
+3,Adaptive Mean Filter,salt_pepper,medium,11,92.81146527,28.45478732,,,
+1,Adaptive Mean Filter,salt_pepper,high,3,91.27144976,28.52745412,,,
+2,Adaptive Mean Filter,salt_pepper,high,3,93.564869,28.41967547,,,
+3,Adaptive Mean Filter,salt_pepper,high,3,90.92698561,28.54387567,,,
+1,Adaptive Mean Filter,salt_pepper,high,7,91.35027263,28.52370513,,,
+2,Adaptive Mean Filter,salt_pepper,high,7,98.93808445,28.17716863,,,
+3,Adaptive Mean Filter,salt_pepper,high,7,100.073241,28.12762396,,,
+1,Adaptive Mean Filter,salt_pepper,high,11,94.08841221,28.39544221,,,
+2,Adaptive Mean Filter,salt_pepper,high,11,101.8249593,28.05226116,,,
+3,Adaptive Mean Filter,salt_pepper,high,11,103.1727625,27.99515302,,,
+1,Adaptive Median Filter,gaussian,low,3,47.40104853,31.37292412,,,
+2,Adaptive Median Filter,gaussian,low,3,56.27461896,30.62767798,,,
+3,Adaptive Median Filter,gaussian,low,3,46.16877416,31.48732017,,,
+1,Adaptive Median Filter,gaussian,low,5,44.51796896,31.64545018,,,
+2,Adaptive Median Filter,gaussian,low,5,57.92242594,30.50233618,,,
+3,Adaptive Median Filter,gaussian,low,5,42.24426186,31.87312635,,,
+1,Adaptive Median Filter,gaussian,low,7,46.68593879,31.43894265,,,
+2,Adaptive Median Filter,gaussian,low,7,61.79685075,30.22114017,,,
+3,Adaptive Median Filter,gaussian,low,7,46.25507449,31.47920976,,,
+1,Adaptive Median Filter,gaussian,medium,3,81.3042927,29.02966885,,,
+2,Adaptive Median Filter,gaussian,medium,3,85.17555627,28.82765382,,,
+3,Adaptive Median Filter,gaussian,medium,3,83.00629981,28.93969306,,,
+1,Adaptive Median Filter,gaussian,medium,5,72.22669153,29.54382639,,,
+2,Adaptive Median Filter,gaussian,medium,5,80.83340555,29.05489485,,,
+3,Adaptive Median Filter,gaussian,medium,5,77.05823281,29.26261316,,,
+1,Adaptive Median Filter,gaussian,medium,7,67.95540466,29.80856358,,,
+2,Adaptive Median Filter,gaussian,medium,7,80.19980914,29.08907026,,,
+3,Adaptive Median Filter,gaussian,medium,7,76.11243194,29.31624762,,,
+1,Adaptive Median Filter,gaussian,high,3,95.23443416,28.34286355,,,
+2,Adaptive Median Filter,gaussian,high,3,97.05427551,28.26065689,,,
+3,Adaptive Median Filter,gaussian,high,3,97.23903683,28.25239712,,,
+1,Adaptive Median Filter,gaussian,high,5,90.40599194,28.56883145,,,
+2,Adaptive Median Filter,gaussian,high,5,94.7813842,28.36357314,,,
+3,Adaptive Median Filter,gaussian,high,5,95.44245673,28.33338751,,,
+1,Adaptive Median Filter,gaussian,high,7,88.63519805,28.65474141,,,
+2,Adaptive Median Filter,gaussian,high,7,95.01815948,28.35273747,,,
+3,Adaptive Median Filter,gaussian,high,7,94.85920271,28.36000891,,,
+1,Adaptive Median Filter,salt_pepper,low,3,33.50364026,32.87988364,,,
+2,Adaptive Median Filter,salt_pepper,low,3,44.44229388,31.65283894,,,
+3,Adaptive Median Filter,salt_pepper,low,3,30.44742277,33.29529823,,,
+1,Adaptive Median Filter,salt_pepper,low,5,38.17086163,32.31348398,,,
+2,Adaptive Median Filter,salt_pepper,low,5,52.15367824,30.95795418,,,
+3,Adaptive Median Filter,salt_pepper,low,5,33.32690403,32.9028539,,,
+1,Adaptive Median Filter,salt_pepper,low,7,42.8167927,31.81466229,,,
+2,Adaptive Median Filter,salt_pepper,low,7,58.41774485,30.46535573,,,
+3,Adaptive Median Filter,salt_pepper,low,7,39.69589314,32.14334783,,,
+1,Adaptive Median Filter,salt_pepper,medium,3,37.10857767,32.43606052,,,
+2,Adaptive Median Filter,salt_pepper,medium,3,48.12628271,31.30698043,,,
+3,Adaptive Median Filter,salt_pepper,medium,3,34.45676566,32.75805852,,,
+1,Adaptive Median Filter,salt_pepper,medium,5,39.49668381,32.16519728,,,
+2,Adaptive Median Filter,salt_pepper,medium,5,53.85604594,30.81845896,,,
+3,Adaptive Median Filter,salt_pepper,medium,5,35.03483998,32.68580223,,,
+1,Adaptive Median Filter,salt_pepper,medium,7,43.54817644,31.74110387,,,
+2,Adaptive Median Filter,salt_pepper,medium,7,59.59102502,30.37899505,,,
+3,Adaptive Median Filter,salt_pepper,medium,7,40.95273521,32.00797448,,,
+1,Adaptive Median Filter,salt_pepper,high,3,44.07233025,31.68914347,,,
+2,Adaptive Median Filter,salt_pepper,high,3,54.19343604,30.79133673,,,
+3,Adaptive Median Filter,salt_pepper,high,3,41.27120927,31.97433167,,,
+1,Adaptive Median Filter,salt_pepper,high,5,42.03252658,31.89494865,,,
+2,Adaptive Median Filter,salt_pepper,high,5,56.53444049,30.60767262,,,
+3,Adaptive Median Filter,salt_pepper,high,5,38.329591,32.29546176,,,
+1,Adaptive Median Filter,salt_pepper,high,7,44.93385717,31.6050666,,,
+2,Adaptive Median Filter,salt_pepper,high,7,60.63381031,30.303655,,,
+3,Adaptive Median Filter,salt_pepper,high,7,42.97849776,31.7982913,,,
+1,Bilateral Filter,gaussian,low,,50.77680298,31.07415008,9,50,50
+2,Bilateral Filter,gaussian,low,,56.14033972,30.63805325,9,50,50
+3,Bilateral Filter,gaussian,low,,50.59454577,31.0897666,9,50,50
+1,Bilateral Filter,gaussian,low,,46.2981893,31.47516355,15,75,75
+2,Bilateral Filter,gaussian,low,,54.1960138,30.79113016,15,75,75
+3,Bilateral Filter,gaussian,low,,49.85617906,31.15361369,15,75,75
+1,Bilateral Filter,gaussian,low,,51.15689901,31.0417615,21,100,100
+2,Bilateral Filter,gaussian,low,,60.41168437,30.31959416,21,100,100
+3,Bilateral Filter,gaussian,low,,56.59631335,30.60292218,21,100,100
+1,Bilateral Filter,gaussian,medium,,95.73043896,28.32030311,9,50,50
+2,Bilateral Filter,gaussian,medium,,95.98637628,28.30870765,9,50,50
+3,Bilateral Filter,gaussian,medium,,93.58507339,28.41873776,9,50,50
+1,Bilateral Filter,gaussian,medium,,91.96164781,28.49473616,15,75,75
+2,Bilateral Filter,gaussian,medium,,93.02543753,28.4447864,15,75,75
+3,Bilateral Filter,gaussian,medium,,91.29350789,28.52640466,15,75,75
+1,Bilateral Filter,gaussian,medium,,88.53225737,28.65978823,21,100,100
+2,Bilateral Filter,gaussian,medium,,90.81933209,28.54902057,21,100,100
+3,Bilateral Filter,gaussian,medium,,90.21991078,28.57777968,21,100,100
+1,Bilateral Filter,gaussian,high,,102.6685537,28.01642917,9,50,50
+2,Bilateral Filter,gaussian,high,,102.933609,28.00523161,9,50,50
+3,Bilateral Filter,gaussian,high,,100.9807574,28.08841737,9,50,50
+1,Bilateral Filter,gaussian,high,,101.4113032,28.06993997,15,75,75
+2,Bilateral Filter,gaussian,high,,102.033094,28.04339305,15,75,75
+3,Bilateral Filter,gaussian,high,,100.7840776,28.09688436,15,75,75
+1,Bilateral Filter,gaussian,high,,99.96254201,28.13243069,21,100,100
+2,Bilateral Filter,gaussian,high,,100.9853561,28.08821959,21,100,100
+3,Bilateral Filter,gaussian,high,,100.8507922,28.09401047,21,100,100
+1,Bilateral Filter,salt_pepper,low,,37.30998971,32.41255232,9,50,50
+2,Bilateral Filter,salt_pepper,low,,42.51412008,31.84547166,9,50,50
+3,Bilateral Filter,salt_pepper,low,,36.03899669,32.56307669,9,50,50
+1,Bilateral Filter,salt_pepper,low,,42.96372514,31.79978431,15,75,75
+2,Bilateral Filter,salt_pepper,low,,49.08007503,31.22175143,15,75,75
+3,Bilateral Filter,salt_pepper,low,,43.31432382,31.76448822,15,75,75
+1,Bilateral Filter,salt_pepper,low,,50.38342164,31.10792703,21,100,100
+2,Bilateral Filter,salt_pepper,low,,58.02863505,30.49438006,21,100,100
+3,Bilateral Filter,salt_pepper,low,,52.01969582,30.96912552,21,100,100
+1,Bilateral Filter,salt_pepper,medium,,42.86267318,31.81001108,9,50,50
+2,Bilateral Filter,salt_pepper,medium,,47.35591157,31.3770616,9,50,50
+3,Bilateral Filter,salt_pepper,medium,,41.41547695,31.95917694,9,50,50
+1,Bilateral Filter,salt_pepper,medium,,47.09750086,31.40082498,15,75,75
+2,Bilateral Filter,salt_pepper,medium,,52.23205853,30.95143219,15,75,75
+3,Bilateral Filter,salt_pepper,medium,,47.28545345,31.38352803,15,75,75
+1,Bilateral Filter,salt_pepper,medium,,53.55692644,30.84264715,21,100,100
+2,Bilateral Filter,salt_pepper,medium,,59.97605428,30.3510247,21,100,100
+3,Bilateral Filter,salt_pepper,medium,,54.55767276,30.76224524,21,100,100
+1,Bilateral Filter,salt_pepper,high,,51.70750857,30.99526748,9,50,50
+2,Bilateral Filter,salt_pepper,high,,55.200034,30.71141016,9,50,50
+3,Bilateral Filter,salt_pepper,high,,50.09326056,31.1330106,9,50,50
+1,Bilateral Filter,salt_pepper,high,,55.03845422,30.72414133,15,75,75
+2,Bilateral Filter,salt_pepper,high,,58.55342814,30.45528034,15,75,75
+3,Bilateral Filter,salt_pepper,high,,54.04605404,30.8031637,15,75,75
+1,Bilateral Filter,salt_pepper,high,,60.4656713,30.31571482,21,100,100
+2,Bilateral Filter,salt_pepper,high,,63.90815504,30.07524081,21,100,100
+3,Bilateral Filter,salt_pepper,high,,59.76573497,30.36628096,21,100,100
